@@ -1,0 +1,1742 @@
+[
+  {
+    "id": 0,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Government tries to stop a newspaper from publishing before it prints",
+    "answer": "Prior restraint",
+    "meaning": "Government censorship before publication; usually unconstitutional under the First Amendment.",
+    "trap": "Not libel, because libel is punishment after false damaging publication.",
+    "related": "New York Times Co. v. United States",
+    "priority": "High"
+  },
+  {
+    "id": 1,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Newspaper publishes false information that damages someone's reputation",
+    "answer": "Libel",
+    "meaning": "Written false statement that harms reputation; public officials must usually show actual malice.",
+    "trap": "Not prior restraint, because the speech already happened.",
+    "related": "NYT v. Sullivan concept",
+    "priority": "High"
+  },
+  {
+    "id": 2,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Government punishes spoken false damaging statement",
+    "answer": "Slander",
+    "meaning": "Spoken defamation, as opposed to written defamation.",
+    "trap": "Not libel, which is written.",
+    "related": null,
+    "priority": "Core"
+  },
+  {
+    "id": 3,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Police search a home without a warrant and find evidence",
+    "answer": "Exclusionary rule",
+    "meaning": "Illegally obtained evidence is generally excluded from trial.",
+    "trap": "Not Miranda, which is about custodial interrogation.",
+    "related": "Mapp v. Ohio",
+    "priority": "High"
+  },
+  {
+    "id": 4,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Police use evidence that came from an illegal search to find more evidence",
+    "answer": "Fruit of the poisonous tree",
+    "meaning": "Evidence derived from illegally obtained evidence may also be excluded.",
+    "trap": "Not independent source if police found it lawfully another way.",
+    "related": "4th Amendment",
+    "priority": "High"
+  },
+  {
+    "id": 5,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Police question a suspect in custody without warning them of rights",
+    "answer": "Miranda warning",
+    "meaning": "Suspects in custody must be told their rights before interrogation.",
+    "trap": "Not exclusionary rule unless the issue is illegal search evidence.",
+    "related": "Miranda v. Arizona",
+    "priority": "High"
+  },
+  {
+    "id": 6,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Poor defendant charged with a felony cannot afford a lawyer",
+    "answer": "Right to counsel",
+    "meaning": "States must provide an attorney for serious criminal defendants who cannot afford one.",
+    "trap": "Not Miranda, which is warnings before questioning.",
+    "related": "Gideon v. Wainwright",
+    "priority": "High"
+  },
+  {
+    "id": 7,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Person is detained and asks a court to review whether imprisonment is legal",
+    "answer": "Writ of habeas corpus",
+    "meaning": "Court order requiring government to justify detention.",
+    "trap": "Not ex post facto; this is about unlawful detention.",
+    "related": "Article I / civil liberties",
+    "priority": "High"
+  },
+  {
+    "id": 8,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Law makes something criminal after someone already did it",
+    "answer": "Ex post facto law",
+    "meaning": "Retroactive criminal laws are unconstitutional.",
+    "trap": "Not bill of attainder, which targets a person/group without trial.",
+    "related": "Article I",
+    "priority": "High"
+  },
+  {
+    "id": 9,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Legislature punishes a named person or group without a trial",
+    "answer": "Bill of attainder",
+    "meaning": "Law that declares someone guilty and punishes them without judicial trial.",
+    "trap": "Not ex post facto unless it retroactively criminalizes past conduct.",
+    "related": "Article I",
+    "priority": "Core"
+  },
+  {
+    "id": 10,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Government forces someone to testify against themselves",
+    "answer": "Self-incrimination protection",
+    "meaning": "Fifth Amendment protects people from being compelled to incriminate themselves.",
+    "trap": "Not due process, though both are Fifth Amendment concepts.",
+    "related": "Fifth Amendment",
+    "priority": "Core"
+  },
+  {
+    "id": 11,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Government takes life, liberty, or property without fair procedure",
+    "answer": "Due process",
+    "meaning": "Government must follow fair procedures before depriving people of life, liberty, or property.",
+    "trap": "Not equal protection, which is about unequal treatment between groups.",
+    "related": "5th/14th Amendments",
+    "priority": "High"
+  },
+  {
+    "id": 12,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "State government violates a Bill of Rights protection",
+    "answer": "Selective incorporation",
+    "meaning": "The Fourteenth Amendment applies many Bill of Rights protections to the states.",
+    "trap": "Not supremacy clause; incorporation is specifically rights against states.",
+    "related": "14th Amendment",
+    "priority": "High"
+  },
+  {
+    "id": 13,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "State law treats people differently by race",
+    "answer": "Strict scrutiny",
+    "meaning": "Racial classifications receive the highest level of judicial review and must serve a compelling interest narrowly tailored.",
+    "trap": "Not intermediate scrutiny, which is often gender classifications.",
+    "related": "Equal Protection Clause",
+    "priority": "High"
+  },
+  {
+    "id": 14,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Law classifies people by gender",
+    "answer": "Intermediate scrutiny",
+    "meaning": "Gender classifications must be substantially related to an important government objective.",
+    "trap": "Not strict scrutiny in most AP Gov contexts.",
+    "related": "Equal Protection Clause",
+    "priority": "High"
+  },
+  {
+    "id": 15,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Economic regulation treats businesses differently",
+    "answer": "Rational basis review",
+    "meaning": "Lowest scrutiny; law usually upheld if rationally related to a legitimate government interest.",
+    "trap": "Not strict scrutiny unless a suspect class or fundamental right is involved.",
+    "related": "Equal Protection / Due Process",
+    "priority": "Core"
+  },
+  {
+    "id": 16,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Public school sponsors prayer or a religious exercise",
+    "answer": "Establishment clause",
+    "meaning": "Government may not establish, sponsor, or endorse religion.",
+    "trap": "Not free exercise; the issue is government promoting religion.",
+    "related": "Engel v. Vitale",
+    "priority": "High"
+  },
+  {
+    "id": 17,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Person wants exemption from a law to practice religion",
+    "answer": "Free exercise clause",
+    "meaning": "Protects religious belief and, in some contexts, religious practice from government interference.",
+    "trap": "Not establishment; the issue is individual religious practice.",
+    "related": "Wisconsin v. Yoder",
+    "priority": "High"
+  },
+  {
+    "id": 18,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Amish parents object to compulsory schooling after eighth grade",
+    "answer": "Free exercise / Yoder",
+    "meaning": "Court protected Amish parents' religious objection to compulsory high school attendance.",
+    "trap": "Not Engel, which is school prayer by government.",
+    "related": "Wisconsin v. Yoder",
+    "priority": "High"
+  },
+  {
+    "id": 19,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "School leads students in official prayer",
+    "answer": "Establishment / Engel",
+    "meaning": "School-sponsored prayer violates the establishment clause.",
+    "trap": "Not Yoder, which is parental religious exemption.",
+    "related": "Engel v. Vitale",
+    "priority": "High"
+  },
+  {
+    "id": 20,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Student wears black armband to protest war at school",
+    "answer": "Symbolic speech",
+    "meaning": "Non-disruptive political expression by students is protected.",
+    "trap": "Not pure speech only; conduct can communicate a political message.",
+    "related": "Tinker v. Des Moines",
+    "priority": "High"
+  },
+  {
+    "id": 21,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Government bans burning a flag as political protest",
+    "answer": "Symbolic speech",
+    "meaning": "Expressive conduct can be protected by the First Amendment.",
+    "trap": "Not unprotected simply because offensive.",
+    "related": "Texas v. Johnson concept",
+    "priority": "Core"
+  },
+  {
+    "id": 22,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Student speech substantially disrupts school operations",
+    "answer": "School speech limits",
+    "meaning": "Student speech may be restricted if it substantially disrupts education.",
+    "trap": "Not Tinker protection if disruption is substantial.",
+    "related": "Tinker v. Des Moines",
+    "priority": "Core"
+  },
+  {
+    "id": 23,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Government requires a permit for parade time/place without discriminating by viewpoint",
+    "answer": "Time, place, and manner regulation",
+    "meaning": "Content-neutral limits on when, where, or how speech occurs may be allowed.",
+    "trap": "Not prior restraint if rules are neutral and not discretionary censorship.",
+    "related": "First Amendment",
+    "priority": "Core"
+  },
+  {
+    "id": 24,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Government bans speech because it dislikes the viewpoint",
+    "answer": "Viewpoint discrimination",
+    "meaning": "Government generally may not favor or punish speech because of viewpoint.",
+    "trap": "Not content-neutral regulation.",
+    "related": "First Amendment",
+    "priority": "High"
+  },
+  {
+    "id": 25,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Speech likely to produce immediate lawless action",
+    "answer": "Incitement",
+    "meaning": "Speech can be punished if directed to and likely to produce imminent lawless action.",
+    "trap": "Not mere advocacy of unpopular ideas.",
+    "related": "Brandenburg concept",
+    "priority": "Core"
+  },
+  {
+    "id": 26,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Government limits campaign spending by outside groups",
+    "answer": "Political spending as speech",
+    "meaning": "Independent political spending is treated as protected speech.",
+    "trap": "Not direct contribution limits, which can be regulated more than independent expenditures.",
+    "related": "Citizens United",
+    "priority": "High"
+  },
+  {
+    "id": 27,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Individual owns handgun for self-defense in the home",
+    "answer": "Second Amendment individual right",
+    "meaning": "Second Amendment protects individual gun ownership for lawful self-defense.",
+    "trap": "Not militia-only interpretation for AP required case.",
+    "related": "DC v. Heller",
+    "priority": "High"
+  },
+  {
+    "id": 28,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "State or city gun law challenged under Second Amendment",
+    "answer": "Incorporated Second Amendment",
+    "meaning": "Second Amendment applies to states through the Fourteenth Amendment.",
+    "trap": "Not Heller alone, which involved federal DC law.",
+    "related": "McDonald v. Chicago",
+    "priority": "High"
+  },
+  {
+    "id": 29,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Police want to search or seize property",
+    "answer": "Fourth Amendment",
+    "meaning": "Protects against unreasonable searches and seizures; usually requires probable cause/warrant.",
+    "trap": "Not Fifth Amendment unless self-incrimination or due process is at issue.",
+    "related": "4th Amendment",
+    "priority": "High"
+  },
+  {
+    "id": 30,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Government takes private property for public use",
+    "answer": "Eminent domain / takings clause",
+    "meaning": "Government may take property for public use with just compensation.",
+    "trap": "Not due process if the focus is compensation for taking.",
+    "related": "5th Amendment",
+    "priority": "Core"
+  },
+  {
+    "id": 31,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Criminal defendant wants a speedy public jury trial",
+    "answer": "Sixth Amendment",
+    "meaning": "Protects trial rights including speedy trial, public trial, impartial jury, and counsel.",
+    "trap": "Not Seventh Amendment, which is civil jury trial.",
+    "related": "6th Amendment",
+    "priority": "Core"
+  },
+  {
+    "id": 32,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Punishment is excessive or barbaric",
+    "answer": "Cruel and unusual punishment",
+    "meaning": "Eighth Amendment bars cruel and unusual punishment and excessive bail/fines.",
+    "trap": "Not due process unless procedure is the focus.",
+    "related": "8th Amendment",
+    "priority": "Core"
+  },
+  {
+    "id": 33,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "People gather to protest peacefully",
+    "answer": "Assembly",
+    "meaning": "First Amendment protects peaceful assembly.",
+    "trap": "Not petition unless asking government for redress.",
+    "related": "First Amendment",
+    "priority": "Core"
+  },
+  {
+    "id": 34,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "People ask government to change policy",
+    "answer": "Petition",
+    "meaning": "First Amendment protects the right to petition government for redress of grievances.",
+    "trap": "Not assembly if emphasis is formal request to government.",
+    "related": "First Amendment",
+    "priority": "Core"
+  },
+  {
+    "id": 35,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Government cannot censor press simply because story embarrasses officials",
+    "answer": "Freedom of the press",
+    "meaning": "Press has strong protection from government censorship.",
+    "trap": "Not national security exception unless government meets heavy burden.",
+    "related": "1st Amendment",
+    "priority": "High"
+  },
+  {
+    "id": 36,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Government treats similarly situated people differently without adequate justification",
+    "answer": "Equal protection",
+    "meaning": "Fourteenth Amendment requires states to provide equal protection of the laws.",
+    "trap": "Not due process, which concerns fair procedures or liberty.",
+    "related": "14th Amendment",
+    "priority": "High"
+  },
+  {
+    "id": 37,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "State denies fundamental right to a group",
+    "answer": "Equal protection / fundamental rights",
+    "meaning": "Courts apply heightened scrutiny when fundamental rights are burdened.",
+    "trap": "Not rational basis when fundamental rights are at stake.",
+    "related": "14th Amendment",
+    "priority": "High"
+  },
+  {
+    "id": 38,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Segregated public schools by race",
+    "answer": "Separate is inherently unequal",
+    "meaning": "Racial segregation in public schools violates Equal Protection.",
+    "trap": "Not Plessy; Brown overturned separate-but-equal in schools.",
+    "related": "Brown v. Board",
+    "priority": "High"
+  },
+  {
+    "id": 39,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Government classification based on race in district drawing",
+    "answer": "Racial gerrymandering",
+    "meaning": "Districts cannot be drawn predominantly on race without sufficient justification.",
+    "trap": "Not partisan gerrymandering.",
+    "related": "Shaw v. Reno",
+    "priority": "High"
+  },
+  {
+    "id": 40,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Laws limit voting by race",
+    "answer": "Fifteenth Amendment",
+    "meaning": "Voting rights cannot be denied based on race.",
+    "trap": "Not Fourteenth if the trigger is voting race specifically.",
+    "related": "15th Amendment",
+    "priority": "Core"
+  },
+  {
+    "id": 41,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Women gain constitutional right to vote",
+    "answer": "Nineteenth Amendment",
+    "meaning": "Prohibits denying vote based on sex.",
+    "trap": "Not 15th, which concerns race.",
+    "related": "19th Amendment",
+    "priority": "Core"
+  },
+  {
+    "id": 42,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Poll tax in federal elections",
+    "answer": "Twenty-Fourth Amendment",
+    "meaning": "Bans poll taxes in federal elections.",
+    "trap": "Not 26th, which concerns voting age.",
+    "related": "24th Amendment",
+    "priority": "Core"
+  },
+  {
+    "id": 43,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "18-year-olds claim right to vote",
+    "answer": "Twenty-Sixth Amendment",
+    "meaning": "Voting age cannot be higher than 18.",
+    "trap": "Not 24th, which is poll taxes.",
+    "related": "26th Amendment",
+    "priority": "Core"
+  },
+  {
+    "id": 44,
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Slavery or involuntary servitude after Civil War",
+    "answer": "Thirteenth Amendment",
+    "meaning": "Abolishes slavery and involuntary servitude except punishment for crime.",
+    "trap": "Not 14th, which is citizenship/due process/equal protection.",
+    "related": "13th Amendment",
+    "priority": "Core"
+  },
+  {
+    "id": 45,
+    "category": "Required Supreme Court Cases",
+    "scenario": "Court creates power to strike down unconstitutional laws",
+    "answer": "Judicial review",
+    "meaning": "Supreme Court can declare laws and actions unconstitutional.",
+    "trap": "Not appellate jurisdiction; this is constitutional review power.",
+    "related": "Marbury v. Madison",
+    "priority": "High"
+  },
+  {
+    "id": 46,
+    "category": "Required Supreme Court Cases",
+    "scenario": "Congress creates national bank and state tries to tax it",
+    "answer": "Implied powers / supremacy",
+    "meaning": "Necessary and Proper Clause expands federal power; states cannot tax federal instruments.",
+    "trap": "Not reserved powers; federal law is supreme here.",
+    "related": "McCulloch v. Maryland",
+    "priority": "High"
+  },
+  {
+    "id": 47,
+    "category": "Required Supreme Court Cases",
+    "scenario": "Congress regulates guns near schools under Commerce Clause",
+    "answer": "Limits on commerce power",
+    "meaning": "Congress cannot regulate non-economic activity too far removed from interstate commerce.",
+    "trap": "Not McCulloch expansion; this is a limit on federal power.",
+    "related": "United States v. Lopez",
+    "priority": "High"
+  },
+  {
+    "id": 48,
+    "category": "Required Supreme Court Cases",
+    "scenario": "One person, one vote redistricting challenge",
+    "answer": "Justiciable redistricting",
+    "meaning": "Federal courts can hear redistricting cases under Equal Protection.",
+    "trap": "Not political question if the case asks equal protection apportionment.",
+    "related": "Baker v. Carr",
+    "priority": "High"
+  },
+  {
+    "id": 49,
+    "category": "Required Supreme Court Cases",
+    "scenario": "Race used as dominant factor in congressional district shape",
+    "answer": "Racial gerrymandering unconstitutional",
+    "meaning": "Districts drawn predominantly by race face strict scrutiny.",
+    "trap": "Not ordinary partisan advantage.",
+    "related": "Shaw v. Reno",
+    "priority": "High"
+  },
+  {
+    "id": 50,
+    "category": "Required Supreme Court Cases",
+    "scenario": "School segregation challenged",
+    "answer": "Equal Protection",
+    "meaning": "Separate public schools are inherently unequal.",
+    "trap": "Not merely due process.",
+    "related": "Brown v. Board",
+    "priority": "High"
+  },
+  {
+    "id": 51,
+    "category": "Required Supreme Court Cases",
+    "scenario": "School-sponsored voluntary prayer",
+    "answer": "Establishment clause",
+    "meaning": "Government-written school prayer violates Establishment Clause.",
+    "trap": "Not free exercise.",
+    "related": "Engel v. Vitale",
+    "priority": "High"
+  },
+  {
+    "id": 52,
+    "category": "Required Supreme Court Cases",
+    "scenario": "Amish students and compulsory schooling",
+    "answer": "Free exercise",
+    "meaning": "Religious liberty can justify exemption from compulsory schooling beyond eighth grade.",
+    "trap": "Not school-sponsored religion.",
+    "related": "Wisconsin v. Yoder",
+    "priority": "High"
+  },
+  {
+    "id": 53,
+    "category": "Required Supreme Court Cases",
+    "scenario": "Student political armband protest",
+    "answer": "Student symbolic speech",
+    "meaning": "Students retain speech rights at school unless substantial disruption.",
+    "trap": "Not absolute speech right in all school settings.",
+    "related": "Tinker v. Des Moines",
+    "priority": "High"
+  },
+  {
+    "id": 54,
+    "category": "Required Supreme Court Cases",
+    "scenario": "Government tries to stop Pentagon Papers publication",
+    "answer": "Prior restraint rejected",
+    "meaning": "Government bears heavy burden to justify stopping publication before it happens.",
+    "trap": "Not libel after publication.",
+    "related": "New York Times Co. v. United States",
+    "priority": "High"
+  },
+  {
+    "id": 55,
+    "category": "Required Supreme Court Cases",
+    "scenario": "Illegal evidence from state police search",
+    "answer": "Exclusionary rule incorporated",
+    "meaning": "Illegally obtained evidence cannot be used in state criminal trials.",
+    "trap": "Not Miranda, which is interrogation.",
+    "related": "Mapp v. Ohio",
+    "priority": "High"
+  },
+  {
+    "id": 56,
+    "category": "Required Supreme Court Cases",
+    "scenario": "Indigent defendant denied lawyer",
+    "answer": "Right to counsel incorporated",
+    "meaning": "States must provide counsel in serious criminal cases.",
+    "trap": "Not self-representation issue.",
+    "related": "Gideon v. Wainwright",
+    "priority": "High"
+  },
+  {
+    "id": 57,
+    "category": "Required Supreme Court Cases",
+    "scenario": "Custodial interrogation without rights warning",
+    "answer": "Miranda rights",
+    "meaning": "Police must inform suspects of rights before custodial interrogation.",
+    "trap": "Not search/seizure issue.",
+    "related": "Miranda v. Arizona",
+    "priority": "High"
+  },
+  {
+    "id": 58,
+    "category": "Required Supreme Court Cases",
+    "scenario": "Individual handgun possession in DC",
+    "answer": "Individual Second Amendment right",
+    "meaning": "Second Amendment protects individual right to possess firearm for lawful self-defense in home.",
+    "trap": "Not state incorporation.",
+    "related": "DC v. Heller",
+    "priority": "High"
+  },
+  {
+    "id": 59,
+    "category": "Required Supreme Court Cases",
+    "scenario": "City handgun ban challenged after Heller",
+    "answer": "Second Amendment incorporated",
+    "meaning": "Second Amendment applies to states and localities through Fourteenth Amendment.",
+    "trap": "Not Heller alone.",
+    "related": "McDonald v. Chicago",
+    "priority": "High"
+  },
+  {
+    "id": 60,
+    "category": "Required Supreme Court Cases",
+    "scenario": "Corporate independent political expenditures",
+    "answer": "Independent spending protected",
+    "meaning": "Government cannot ban independent corporate election spending.",
+    "trap": "Not coordinated campaign contributions.",
+    "related": "Citizens United v. FEC",
+    "priority": "High"
+  },
+  {
+    "id": 61,
+    "category": "Required Supreme Court Cases",
+    "scenario": "Political spending treated as political expression",
+    "answer": "Campaign finance speech",
+    "meaning": "Restrictions on independent expenditures implicate First Amendment speech.",
+    "trap": "Not voting rights issue.",
+    "related": "Citizens United v. FEC",
+    "priority": "High"
+  },
+  {
+    "id": 62,
+    "category": "Required Supreme Court Cases",
+    "scenario": "Federal power through Necessary and Proper Clause",
+    "answer": "Implied powers",
+    "meaning": "Congress has powers beyond those expressly listed when necessary and proper to enumerated powers.",
+    "trap": "Not reserved state powers when tied to enumerated federal power.",
+    "related": "McCulloch v. Maryland",
+    "priority": "High"
+  },
+  {
+    "id": 63,
+    "category": "Required Supreme Court Cases",
+    "scenario": "State claims sovereignty against valid federal law",
+    "answer": "Supremacy Clause",
+    "meaning": "Constitution and federal laws made under it are supreme over state laws.",
+    "trap": "Not nullification.",
+    "related": "McCulloch v. Maryland",
+    "priority": "Core"
+  },
+  {
+    "id": 64,
+    "category": "Required Supreme Court Cases",
+    "scenario": "Court refuses to treat all political issues as nonjusticiable",
+    "answer": "Judicially manageable standards",
+    "meaning": "Some redistricting/apportionment claims can be resolved by courts.",
+    "trap": "Not always political question.",
+    "related": "Baker v. Carr",
+    "priority": "Core"
+  },
+  {
+    "id": 65,
+    "category": "Required Supreme Court Cases",
+    "scenario": "District shape looks bizarre due to race",
+    "answer": "Equal Protection racial districting",
+    "meaning": "Racial gerrymanders can violate equal protection even without vote dilution.",
+    "trap": "Not simple majority-minority district automatically invalid.",
+    "related": "Shaw v. Reno",
+    "priority": "Core"
+  },
+  {
+    "id": 66,
+    "category": "Required Supreme Court Cases",
+    "scenario": "Student speech is political and passive",
+    "answer": "Tinker protection",
+    "meaning": "Political student expression is protected absent substantial disruption.",
+    "trap": "Not Fraser/Morse style school discipline issue in AP required cases.",
+    "related": "Tinker v. Des Moines",
+    "priority": "High"
+  },
+  {
+    "id": 67,
+    "category": "Required Supreme Court Cases",
+    "scenario": "National security claim used to stop publication",
+    "answer": "Heavy burden for prior restraint",
+    "meaning": "Government must meet very high burden to censor press before publication.",
+    "trap": "Not automatic deference to executive.",
+    "related": "New York Times Co. v. United States",
+    "priority": "High"
+  },
+  {
+    "id": 68,
+    "category": "Required Supreme Court Cases",
+    "scenario": "Bill of Rights applies to states one right at a time",
+    "answer": "Selective incorporation",
+    "meaning": "The Fourteenth Amendment incorporates many individual rights against states.",
+    "trap": "Not privileges or immunities in standard AP framing.",
+    "related": "Mapp/Gideon/McDonald",
+    "priority": "High"
+  },
+  {
+    "id": 69,
+    "category": "Required Supreme Court Cases",
+    "scenario": "Abortion question in historical required-case framing",
+    "answer": "Privacy/liberty interest",
+    "meaning": "Historically taught as privacy/right-to-choose precedent, but current law changed after Dobbs.",
+    "trap": "Do not rely on Roe for current law questions unless the AP material asks historical required case context.",
+    "related": "Roe v. Wade / Dobbs context",
+    "priority": "Caution"
+  },
+  {
+    "id": 70,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Large republic controls factions better than small republic",
+    "answer": "Federalist 10",
+    "meaning": "Madison argues factions are controlled by extended republic and representation.",
+    "trap": "Not Federalist 51; that is checks and balances.",
+    "related": "Federalist 10",
+    "priority": "High"
+  },
+  {
+    "id": 71,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Ambition must be made to counteract ambition",
+    "answer": "Federalist 51",
+    "meaning": "Checks and balances and separation of powers prevent tyranny.",
+    "trap": "Not Federalist 10; that is factions.",
+    "related": "Federalist 51",
+    "priority": "High"
+  },
+  {
+    "id": 72,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Judiciary has neither force nor will, only judgment",
+    "answer": "Federalist 78",
+    "meaning": "Judiciary is least dangerous branch; supports judicial independence and review.",
+    "trap": "Not Federalist 51, which is interbranch checks broadly.",
+    "related": "Federalist 78",
+    "priority": "High"
+  },
+  {
+    "id": 73,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Central government will become too powerful and threaten liberty",
+    "answer": "Brutus 1",
+    "meaning": "Anti-Federalist argument against large republic and broad federal power.",
+    "trap": "Not Federalist 10, which defends large republic.",
+    "related": "Brutus 1",
+    "priority": "High"
+  },
+  {
+    "id": 74,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Weak national government cannot tax or regulate commerce",
+    "answer": "Articles of Confederation",
+    "meaning": "First national government had weak central authority, no executive, and limited power.",
+    "trap": "Not Constitution, which strengthened national government.",
+    "related": "Articles of Confederation",
+    "priority": "High"
+  },
+  {
+    "id": 75,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Natural rights, consent of governed, right to revolution",
+    "answer": "Declaration of Independence",
+    "meaning": "States principles for independence: natural rights and popular sovereignty.",
+    "trap": "Not Constitution, which structures government.",
+    "related": "Declaration of Independence",
+    "priority": "High"
+  },
+  {
+    "id": 76,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Structures branches, federalism, and national government powers",
+    "answer": "Constitution",
+    "meaning": "Creates government structure and allocates powers among branches and levels.",
+    "trap": "Not Declaration, which states grievances and principles.",
+    "related": "U.S. Constitution",
+    "priority": "High"
+  },
+  {
+    "id": 77,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "First ten amendments protect individual liberties",
+    "answer": "Bill of Rights",
+    "meaning": "Protects freedoms such as speech, religion, due process, and rights of accused.",
+    "trap": "Not Articles I-III structure.",
+    "related": "Bill of Rights",
+    "priority": "High"
+  },
+  {
+    "id": 78,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Congress may make laws needed to carry out enumerated powers",
+    "answer": "Necessary and Proper Clause",
+    "meaning": "Gives Congress implied powers.",
+    "trap": "Not supremacy; that resolves conflicts with state law.",
+    "related": "Article I",
+    "priority": "High"
+  },
+  {
+    "id": 79,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Federal law defeats conflicting state law",
+    "answer": "Supremacy Clause",
+    "meaning": "Constitution and valid federal law are supreme over state laws.",
+    "trap": "Not commerce clause.",
+    "related": "Article VI",
+    "priority": "High"
+  },
+  {
+    "id": 80,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Congress regulates trade among states",
+    "answer": "Commerce Clause",
+    "meaning": "Source of federal power over interstate commerce.",
+    "trap": "Not police powers, which are state powers.",
+    "related": "Article I",
+    "priority": "High"
+  },
+  {
+    "id": 81,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Powers not delegated to federal government reserved to states",
+    "answer": "Tenth Amendment",
+    "meaning": "Basis for reserved powers and state sovereignty.",
+    "trap": "Not supremacy clause.",
+    "related": "10th Amendment",
+    "priority": "High"
+  },
+  {
+    "id": 82,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "No quartering soldiers in homes",
+    "answer": "Third Amendment",
+    "meaning": "Protects against forced quartering of troops.",
+    "trap": "Rarely central in AP Gov.",
+    "related": "3rd Amendment",
+    "priority": "Low"
+  },
+  {
+    "id": 83,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Right to bear arms",
+    "answer": "Second Amendment",
+    "meaning": "Protects individual firearm possession in AP required case framing.",
+    "trap": "Not militia-only in Heller context.",
+    "related": "2nd Amendment",
+    "priority": "Core"
+  },
+  {
+    "id": 84,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Freedom of speech, religion, press, assembly, petition",
+    "answer": "First Amendment",
+    "meaning": "Protects core expressive and religious liberties.",
+    "trap": "Not 14th unless applied to states.",
+    "related": "1st Amendment",
+    "priority": "High"
+  },
+  {
+    "id": 85,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Protection against unreasonable search and seizure",
+    "answer": "Fourth Amendment",
+    "meaning": "Warrant/probable cause and privacy against searches.",
+    "trap": "Not Fifth self-incrimination.",
+    "related": "4th Amendment",
+    "priority": "High"
+  },
+  {
+    "id": 86,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Grand jury, double jeopardy, self-incrimination, due process, takings",
+    "answer": "Fifth Amendment",
+    "meaning": "Criminal and property protections against federal government.",
+    "trap": "Not Sixth trial rights.",
+    "related": "5th Amendment",
+    "priority": "Core"
+  },
+  {
+    "id": 87,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Speedy trial, jury, counsel, confront witnesses",
+    "answer": "Sixth Amendment",
+    "meaning": "Criminal trial rights.",
+    "trap": "Not Eighth punishment.",
+    "related": "6th Amendment",
+    "priority": "Core"
+  },
+  {
+    "id": 88,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Civil jury trial",
+    "answer": "Seventh Amendment",
+    "meaning": "Jury trial in civil cases.",
+    "trap": "Not Sixth criminal jury trial.",
+    "related": "7th Amendment",
+    "priority": "Low"
+  },
+  {
+    "id": 89,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "No excessive bail/fines, cruel and unusual punishment",
+    "answer": "Eighth Amendment",
+    "meaning": "Limits punishment and bail/fines.",
+    "trap": "Not Fifth due process.",
+    "related": "8th Amendment",
+    "priority": "Core"
+  },
+  {
+    "id": 90,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Rights not listed are retained by people",
+    "answer": "Ninth Amendment",
+    "meaning": "Enumeration of some rights does not deny others retained by people.",
+    "trap": "Often less tested than 10th.",
+    "related": "9th Amendment",
+    "priority": "Low"
+  },
+  {
+    "id": 91,
+    "category": "Foundational Documents & Amendments",
+    "scenario": "Citizenship, due process, equal protection, incorporation",
+    "answer": "Fourteenth Amendment",
+    "meaning": "Applies due process and equal protection to states; basis for incorporation.",
+    "trap": "Not 15th voting by race.",
+    "related": "14th Amendment",
+    "priority": "High"
+  },
+  {
+    "id": 92,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "Congress holds hearings to question agency officials",
+    "answer": "Oversight",
+    "meaning": "Congress monitors executive branch and agencies through hearings/investigations.",
+    "trap": "Not advice and consent unless confirming nominees.",
+    "related": "Congress",
+    "priority": "High"
+  },
+  {
+    "id": 93,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "Congress controls agency budget",
+    "answer": "Power of the purse",
+    "meaning": "Congress influences policy by appropriating or withholding funds.",
+    "trap": "Not executive order.",
+    "related": "Congress",
+    "priority": "High"
+  },
+  {
+    "id": 94,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "Senate confirms judges or cabinet members",
+    "answer": "Advice and consent",
+    "meaning": "Senate checks president through confirmations and treaty ratification.",
+    "trap": "Not House power.",
+    "related": "Senate",
+    "priority": "High"
+  },
+  {
+    "id": 95,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "Senate approves treaties by two-thirds vote",
+    "answer": "Treaty ratification",
+    "meaning": "President negotiates treaties, Senate ratifies by two-thirds.",
+    "trap": "Not executive agreement, which bypasses formal Senate treaty approval.",
+    "related": "President/Senate",
+    "priority": "High"
+  },
+  {
+    "id": 96,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "President makes international agreement without Senate treaty vote",
+    "answer": "Executive agreement",
+    "meaning": "Agreement between president and foreign leader not requiring Senate ratification.",
+    "trap": "Not treaty.",
+    "related": "Presidency",
+    "priority": "High"
+  },
+  {
+    "id": 97,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "President directs federal agencies how to implement policy",
+    "answer": "Executive order",
+    "meaning": "Presidential directive to executive branch.",
+    "trap": "Not a statute passed by Congress.",
+    "related": "Presidency",
+    "priority": "High"
+  },
+  {
+    "id": 98,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "President rejects a bill passed by Congress",
+    "answer": "Veto",
+    "meaning": "President can veto legislation; Congress may override with two-thirds of both chambers.",
+    "trap": "Not pocket veto unless Congress adjourns and 10 days pass.",
+    "related": "Presidency",
+    "priority": "Core"
+  },
+  {
+    "id": 99,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "Congress passes bill over president's veto",
+    "answer": "Veto override",
+    "meaning": "Requires two-thirds vote in House and Senate.",
+    "trap": "Not simple majority.",
+    "related": "Checks and balances",
+    "priority": "Core"
+  },
+  {
+    "id": 100,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "President uses media attention to pressure Congress",
+    "answer": "Bully pulpit",
+    "meaning": "President appeals to public to shape agenda and pressure lawmakers.",
+    "trap": "Not executive order, which directly instructs agencies.",
+    "related": "Presidency",
+    "priority": "Core"
+  },
+  {
+    "id": 101,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "President appoints supporters to agency positions",
+    "answer": "Appointment power",
+    "meaning": "President influences bureaucracy through appointments.",
+    "trap": "Not congressional oversight.",
+    "related": "Presidency",
+    "priority": "Core"
+  },
+  {
+    "id": 102,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "Agency writes detailed rules to implement a law",
+    "answer": "Rulemaking",
+    "meaning": "Bureaucracy creates regulations under authority delegated by Congress.",
+    "trap": "Not legislation itself.",
+    "related": "Bureaucracy",
+    "priority": "High"
+  },
+  {
+    "id": 103,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "Agency decides how strictly to enforce unclear law",
+    "answer": "Bureaucratic discretion",
+    "meaning": "Agencies have flexibility in implementation and enforcement.",
+    "trap": "Not judicial review.",
+    "related": "Bureaucracy",
+    "priority": "High"
+  },
+  {
+    "id": 104,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "Agency fines or sanctions after internal hearing",
+    "answer": "Bureaucratic adjudication",
+    "meaning": "Agencies apply rules in specific disputes.",
+    "trap": "Not Article III trial, though review may be possible.",
+    "related": "Bureaucracy",
+    "priority": "Core"
+  },
+  {
+    "id": 105,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "Congress gives broad goals and lets agency fill details",
+    "answer": "Delegated discretionary authority",
+    "meaning": "Congress delegates implementation details to bureaucracy.",
+    "trap": "Not unconstitutional automatically.",
+    "related": "Bureaucracy",
+    "priority": "Core"
+  },
+  {
+    "id": 106,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "Iron triangle of committee, agency, interest group",
+    "answer": "Iron triangle",
+    "meaning": "Stable policy relationship among congressional committees, agencies, and interest groups.",
+    "trap": "Not issue network, which is broader and less stable.",
+    "related": "Bureaucracy",
+    "priority": "Core"
+  },
+  {
+    "id": 107,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "Loose coalition of experts, groups, agencies around policy area",
+    "answer": "Issue network",
+    "meaning": "Fluid network shaping policy across institutions.",
+    "trap": "Not iron triangle if broad/fluid.",
+    "related": "Bureaucracy",
+    "priority": "Core"
+  },
+  {
+    "id": 108,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "Supreme Court follows earlier precedent",
+    "answer": "Stare decisis",
+    "meaning": "Courts generally follow prior decisions to promote stability.",
+    "trap": "Not judicial review.",
+    "related": "Courts",
+    "priority": "High"
+  },
+  {
+    "id": 109,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "Court declares law unconstitutional",
+    "answer": "Judicial review",
+    "meaning": "Power to invalidate laws/actions conflicting with Constitution.",
+    "trap": "Not stare decisis.",
+    "related": "Courts",
+    "priority": "High"
+  },
+  {
+    "id": 110,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "Court chooses not to hear case; lower ruling stands",
+    "answer": "Denial of certiorari",
+    "meaning": "Supreme Court declines review; does not necessarily endorse lower court reasoning.",
+    "trap": "Not a merits decision.",
+    "related": "Courts",
+    "priority": "Core"
+  },
+  {
+    "id": 111,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "Four justices must agree to hear a Supreme Court case",
+    "answer": "Rule of four",
+    "meaning": "At least four justices vote to grant certiorari.",
+    "trap": "Not majority decision on merits.",
+    "related": "Courts",
+    "priority": "Core"
+  },
+  {
+    "id": 112,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "Brief filed by non-party interest group",
+    "answer": "Amicus curiae brief",
+    "meaning": "Friend-of-the-court brief offering arguments/information.",
+    "trap": "Not lobbying Congress.",
+    "related": "Courts/Interest Groups",
+    "priority": "Core"
+  },
+  {
+    "id": 113,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "President chooses not to enforce a law aggressively",
+    "answer": "Enforcement discretion",
+    "meaning": "Executive branch has some discretion in enforcing laws.",
+    "trap": "Not repeal; law remains on books.",
+    "related": "Presidency/Bureaucracy",
+    "priority": "Core"
+  },
+  {
+    "id": 114,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "House formally accuses president of wrongdoing",
+    "answer": "Impeachment",
+    "meaning": "House impeaches by majority vote; Senate tries/removes by two-thirds.",
+    "trap": "Not removal by House alone.",
+    "related": "Congress",
+    "priority": "High"
+  },
+  {
+    "id": 115,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "Senate removes official after impeachment trial",
+    "answer": "Conviction/removal",
+    "meaning": "Senate can convict and remove with two-thirds vote.",
+    "trap": "Not simple majority.",
+    "related": "Congress",
+    "priority": "Core"
+  },
+  {
+    "id": 116,
+    "category": "Congress, Presidency, Courts & Bureaucracy",
+    "scenario": "Congressional districts drawn by state legislatures after census",
+    "answer": "Redistricting",
+    "meaning": "States redraw district boundaries after reapportionment.",
+    "trap": "Not reapportionment, which allocates seats among states.",
+    "related": "Congress/Elections",
+    "priority": "High"
+  },
+  {
+    "id": 117,
+    "category": "Federalism",
+    "scenario": "National and state governments share a power such as taxation",
+    "answer": "Concurrent powers",
+    "meaning": "Powers exercised by both federal and state governments.",
+    "trap": "Not exclusive national powers.",
+    "related": "Federalism",
+    "priority": "Core"
+  },
+  {
+    "id": 118,
+    "category": "Federalism",
+    "scenario": "Only national government coins money or declares war",
+    "answer": "Exclusive/delegated powers",
+    "meaning": "Powers granted to national government by Constitution.",
+    "trap": "Not reserved powers.",
+    "related": "Federalism",
+    "priority": "Core"
+  },
+  {
+    "id": 119,
+    "category": "Federalism",
+    "scenario": "States run elections and set many criminal laws",
+    "answer": "Reserved powers",
+    "meaning": "Powers retained by states under Tenth Amendment.",
+    "trap": "Not concurrent unless both levels share it.",
+    "related": "10th Amendment",
+    "priority": "High"
+  },
+  {
+    "id": 120,
+    "category": "Federalism",
+    "scenario": "National government gives states money with conditions",
+    "answer": "Categorical grant",
+    "meaning": "Federal funds for specific purposes with conditions.",
+    "trap": "Not block grant, which is broader and more flexible.",
+    "related": "Fiscal federalism",
+    "priority": "High"
+  },
+  {
+    "id": 121,
+    "category": "Federalism",
+    "scenario": "Federal grant gives states broad flexibility",
+    "answer": "Block grant",
+    "meaning": "Federal funding for broad policy area with fewer restrictions.",
+    "trap": "Not categorical grant.",
+    "related": "Fiscal federalism",
+    "priority": "High"
+  },
+  {
+    "id": 122,
+    "category": "Federalism",
+    "scenario": "Federal government orders states to do something without funding",
+    "answer": "Unfunded mandate",
+    "meaning": "Federal requirement imposed on states without sufficient money.",
+    "trap": "Not grant, because money is not the incentive.",
+    "related": "Federalism",
+    "priority": "High"
+  },
+  {
+    "id": 123,
+    "category": "Federalism",
+    "scenario": "Federal money used to pressure states to adopt policy",
+    "answer": "Fiscal federalism",
+    "meaning": "Federal spending influences state policy.",
+    "trap": "Not direct command if optional conditional funds.",
+    "related": "Federalism",
+    "priority": "High"
+  },
+  {
+    "id": 124,
+    "category": "Federalism",
+    "scenario": "Federal and state governments have distinct separate spheres",
+    "answer": "Dual federalism",
+    "meaning": "Layer-cake federalism with clearer separation of roles.",
+    "trap": "Not cooperative federalism.",
+    "related": "Federalism",
+    "priority": "Core"
+  },
+  {
+    "id": 125,
+    "category": "Federalism",
+    "scenario": "Federal and state governments work together on policy",
+    "answer": "Cooperative federalism",
+    "meaning": "Marble-cake federalism with shared implementation.",
+    "trap": "Not dual federalism.",
+    "related": "Federalism",
+    "priority": "Core"
+  },
+  {
+    "id": 126,
+    "category": "Federalism",
+    "scenario": "States test policy ideas before national adoption",
+    "answer": "Laboratories of democracy",
+    "meaning": "States can experiment with policies.",
+    "trap": "Not supremacy clause.",
+    "related": "Federalism",
+    "priority": "Core"
+  },
+  {
+    "id": 127,
+    "category": "Federalism",
+    "scenario": "Federal minimum standard but states can go beyond",
+    "answer": "Preemption / cooperative federalism",
+    "meaning": "Federal law may set baseline; state laws cannot conflict but can sometimes be stricter.",
+    "trap": "Not reserved power if federal law occupies field.",
+    "related": "Federalism",
+    "priority": "Core"
+  },
+  {
+    "id": 128,
+    "category": "Federalism",
+    "scenario": "State law conflicts with valid federal law",
+    "answer": "Supremacy Clause",
+    "meaning": "Federal law prevails over conflicting state law.",
+    "trap": "Not Tenth Amendment.",
+    "related": "Article VI",
+    "priority": "High"
+  },
+  {
+    "id": 129,
+    "category": "Federalism",
+    "scenario": "States must recognize other states' public acts and records",
+    "answer": "Full Faith and Credit Clause",
+    "meaning": "States honor legal proceedings/records from other states.",
+    "trap": "Not privileges and immunities.",
+    "related": "Article IV",
+    "priority": "Core"
+  },
+  {
+    "id": 130,
+    "category": "Federalism",
+    "scenario": "State cannot discriminate against citizens of other states without reason",
+    "answer": "Privileges and Immunities Clause",
+    "meaning": "Protects interstate equality for basic rights and economic activity.",
+    "trap": "Not full faith and credit.",
+    "related": "Article IV",
+    "priority": "Core"
+  },
+  {
+    "id": 131,
+    "category": "Federalism",
+    "scenario": "Federal government cannot commandeer state officials",
+    "answer": "Anti-commandeering principle",
+    "meaning": "Federal government generally cannot force states to administer federal programs.",
+    "trap": "Not unfunded mandate exactly, though related.",
+    "related": "Federalism doctrine",
+    "priority": "Advanced"
+  },
+  {
+    "id": 132,
+    "category": "Federalism",
+    "scenario": "State police powers over health, safety, welfare",
+    "answer": "Police powers",
+    "meaning": "Core state authority to regulate for health, safety, welfare, morals.",
+    "trap": "Not federal police power; federal government needs enumerated power.",
+    "related": "10th Amendment",
+    "priority": "High"
+  },
+  {
+    "id": 133,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Coverage focuses on who is winning polls and campaign momentum",
+    "answer": "Horse race journalism",
+    "meaning": "Media frames election as competition rather than policy debate.",
+    "trap": "Not agenda setting alone.",
+    "related": "Media",
+    "priority": "High"
+  },
+  {
+    "id": 134,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Media influences which issues people think are important",
+    "answer": "Agenda setting",
+    "meaning": "Media does not tell people what to think, but what to think about.",
+    "trap": "Not framing, which is how issue is presented.",
+    "related": "Media",
+    "priority": "High"
+  },
+  {
+    "id": 135,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Media presents an issue as crime problem vs economic problem",
+    "answer": "Framing",
+    "meaning": "Media shapes how people interpret an issue.",
+    "trap": "Not agenda setting.",
+    "related": "Media",
+    "priority": "High"
+  },
+  {
+    "id": 136,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Media coverage makes voters judge president by economy or scandal",
+    "answer": "Priming",
+    "meaning": "Media affects standards people use to evaluate leaders.",
+    "trap": "Not framing, which shapes interpretation of issue.",
+    "related": "Media",
+    "priority": "High"
+  },
+  {
+    "id": 137,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "District boundaries drawn to favor one party",
+    "answer": "Partisan gerrymandering",
+    "meaning": "Drawing districts for partisan advantage.",
+    "trap": "Not racial gerrymandering unless race is predominant factor.",
+    "related": "Elections",
+    "priority": "High"
+  },
+  {
+    "id": 138,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "District boundaries drawn mainly by race",
+    "answer": "Racial gerrymandering",
+    "meaning": "Race as predominant factor triggers Equal Protection concerns.",
+    "trap": "Not partisan gerrymandering.",
+    "related": "Shaw v. Reno",
+    "priority": "High"
+  },
+  {
+    "id": 139,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Candidate wins presidency without popular vote",
+    "answer": "Electoral College",
+    "meaning": "President chosen by electors; most states use winner-take-all.",
+    "trap": "Not national popular vote system.",
+    "related": "Elections",
+    "priority": "High"
+  },
+  {
+    "id": 140,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Winner-take-all elections discourage third parties",
+    "answer": "Single-member plurality system",
+    "meaning": "Electoral rules tend to support two-party system.",
+    "trap": "Not proportional representation.",
+    "related": "Elections",
+    "priority": "High"
+  },
+  {
+    "id": 141,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Voters choose party nominees in an election",
+    "answer": "Primary election",
+    "meaning": "Voters select party candidates for general election.",
+    "trap": "Not caucus, which is party meeting.",
+    "related": "Elections",
+    "priority": "Core"
+  },
+  {
+    "id": 142,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Party members meet locally to choose delegates/nominee",
+    "answer": "Caucus",
+    "meaning": "Meeting-based nomination process.",
+    "trap": "Not primary.",
+    "related": "Elections",
+    "priority": "Core"
+  },
+  {
+    "id": 143,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Only registered party members vote in nomination contest",
+    "answer": "Closed primary",
+    "meaning": "Primary limited to party members.",
+    "trap": "Not open primary.",
+    "related": "Elections",
+    "priority": "Core"
+  },
+  {
+    "id": 144,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Any voter can choose which party primary to vote in",
+    "answer": "Open primary",
+    "meaning": "Voters are not restricted to their registered party's primary.",
+    "trap": "Not closed primary.",
+    "related": "Elections",
+    "priority": "Core"
+  },
+  {
+    "id": 145,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Party elites gather at national convention",
+    "answer": "National convention",
+    "meaning": "Party formally nominates candidate and adopts platform.",
+    "trap": "Not general election.",
+    "related": "Parties",
+    "priority": "Core"
+  },
+  {
+    "id": 146,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Party statement of policy goals",
+    "answer": "Party platform",
+    "meaning": "Official policy positions of a political party.",
+    "trap": "Not party realignment.",
+    "related": "Parties",
+    "priority": "Core"
+  },
+  {
+    "id": 147,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Long-term shift in party coalitions",
+    "answer": "Realignment",
+    "meaning": "Durable change in party support and electoral coalitions.",
+    "trap": "Not dealignment, which is weakening party attachment.",
+    "related": "Parties",
+    "priority": "High"
+  },
+  {
+    "id": 148,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Voters become less attached to political parties",
+    "answer": "Dealignment",
+    "meaning": "Decline in party identification.",
+    "trap": "Not realignment to another party.",
+    "related": "Parties",
+    "priority": "Core"
+  },
+  {
+    "id": 149,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Group tries to influence policy without nominating candidates",
+    "answer": "Interest group",
+    "meaning": "Organization seeking to influence public policy.",
+    "trap": "Not political party, which runs candidates.",
+    "related": "Interest Groups",
+    "priority": "Core"
+  },
+  {
+    "id": 150,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Interest group directly contacts officials",
+    "answer": "Lobbying",
+    "meaning": "Attempt to influence policymakers directly.",
+    "trap": "Not grassroots lobbying.",
+    "related": "Interest Groups",
+    "priority": "High"
+  },
+  {
+    "id": 151,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Interest group mobilizes citizens to contact officials",
+    "answer": "Grassroots lobbying",
+    "meaning": "Public pressure campaign targeting policymakers indirectly.",
+    "trap": "Not direct lobbying.",
+    "related": "Interest Groups",
+    "priority": "High"
+  },
+  {
+    "id": 152,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Group gives money directly to candidates with limits",
+    "answer": "PAC",
+    "meaning": "Political action committee can contribute directly subject to limits.",
+    "trap": "Not Super PAC, which makes independent expenditures.",
+    "related": "Campaign Finance",
+    "priority": "High"
+  },
+  {
+    "id": 153,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Group spends unlimited money independently, no coordination",
+    "answer": "Super PAC",
+    "meaning": "May raise/spend unlimited independent expenditures but cannot coordinate with candidates.",
+    "trap": "Not PAC direct contribution.",
+    "related": "Campaign Finance",
+    "priority": "High"
+  },
+  {
+    "id": 154,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Political spending not disclosed clearly",
+    "answer": "Dark money",
+    "meaning": "Political spending by groups that do not fully disclose donors.",
+    "trap": "Not PAC if direct contribution disclosed.",
+    "related": "Campaign Finance",
+    "priority": "Core"
+  },
+  {
+    "id": 155,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Candidate focuses resources on competitive states",
+    "answer": "Swing state strategy",
+    "meaning": "Electoral College incentivizes attention to battleground states.",
+    "trap": "Not proportional allocation.",
+    "related": "Elections",
+    "priority": "Core"
+  },
+  {
+    "id": 156,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Incumbent gets free media and constituent service advantages",
+    "answer": "Incumbency advantage",
+    "meaning": "Sitting officeholders have name recognition, fundraising, casework, and media access.",
+    "trap": "Not coattail effect.",
+    "related": "Elections",
+    "priority": "High"
+  },
+  {
+    "id": 157,
+    "category": "Elections, Parties, Media & Interest Groups",
+    "scenario": "Popular presidential candidate helps down-ballot candidates",
+    "answer": "Coattail effect",
+    "meaning": "Strong top-ticket candidate boosts same-party candidates.",
+    "trap": "Not incumbency advantage.",
+    "related": "Elections",
+    "priority": "Core"
+  },
+  {
+    "id": 158,
+    "category": "Public Opinion & Polling",
+    "scenario": "Everyone in population has equal chance of selection",
+    "answer": "Random sample",
+    "meaning": "Sampling method that gives each member equal chance.",
+    "trap": "Not representative sample, which describes how well sample matches population.",
+    "related": "Polling",
+    "priority": "High"
+  },
+  {
+    "id": 159,
+    "category": "Public Opinion & Polling",
+    "scenario": "Sample mirrors population demographics",
+    "answer": "Representative sample",
+    "meaning": "Sample resembles larger population on relevant traits.",
+    "trap": "Not random sample necessarily, though random helps achieve it.",
+    "related": "Polling",
+    "priority": "High"
+  },
+  {
+    "id": 160,
+    "category": "Public Opinion & Polling",
+    "scenario": "Poll says 52% ±3%",
+    "answer": "Margin of error",
+    "meaning": "Range of likely sampling error around poll estimate.",
+    "trap": "Not approval rating.",
+    "related": "Polling",
+    "priority": "High"
+  },
+  {
+    "id": 161,
+    "category": "Public Opinion & Polling",
+    "scenario": "Question wording pushes respondent toward answer",
+    "answer": "Question wording bias",
+    "meaning": "Poll wording affects responses and undermines validity.",
+    "trap": "Not sampling error.",
+    "related": "Polling",
+    "priority": "High"
+  },
+  {
+    "id": 162,
+    "category": "Public Opinion & Polling",
+    "scenario": "Poll of voters immediately after voting",
+    "answer": "Exit poll",
+    "meaning": "Survey conducted as people leave polling place.",
+    "trap": "Not tracking poll over time.",
+    "related": "Polling",
+    "priority": "Core"
+  },
+  {
+    "id": 163,
+    "category": "Public Opinion & Polling",
+    "scenario": "Repeated polling of same race over time",
+    "answer": "Tracking poll",
+    "meaning": "Measures changes in opinion during campaign.",
+    "trap": "Not exit poll.",
+    "related": "Polling",
+    "priority": "Core"
+  },
+  {
+    "id": 164,
+    "category": "Public Opinion & Polling",
+    "scenario": "Poll taken very close to election to affect turnout/perception",
+    "answer": "Election poll / possible bandwagon effect",
+    "meaning": "Late polls can shape perceptions and strategy.",
+    "trap": "Not margin of error unless uncertainty is focus.",
+    "related": "Polling",
+    "priority": "Core"
+  },
+  {
+    "id": 165,
+    "category": "Public Opinion & Polling",
+    "scenario": "Family, school, peers, media shape political beliefs",
+    "answer": "Political socialization",
+    "meaning": "Process by which people develop political values.",
+    "trap": "Not ideology itself.",
+    "related": "Public Opinion",
+    "priority": "High"
+  },
+  {
+    "id": 166,
+    "category": "Public Opinion & Polling",
+    "scenario": "Beliefs about government's proper role",
+    "answer": "Political ideology",
+    "meaning": "Coherent set of political beliefs, e.g., liberal/conservative.",
+    "trap": "Not party identification.",
+    "related": "Public Opinion",
+    "priority": "High"
+  },
+  {
+    "id": 167,
+    "category": "Public Opinion & Polling",
+    "scenario": "Feeling that one's participation can affect politics",
+    "answer": "Political efficacy",
+    "meaning": "Belief that political participation matters.",
+    "trap": "Not political socialization.",
+    "related": "Public Opinion",
+    "priority": "High"
+  },
+  {
+    "id": 168,
+    "category": "Public Opinion & Polling",
+    "scenario": "Belief government is responsive to people",
+    "answer": "External efficacy",
+    "meaning": "Belief that institutions respond to citizens.",
+    "trap": "Not internal efficacy.",
+    "related": "Public Opinion",
+    "priority": "Advanced"
+  },
+  {
+    "id": 169,
+    "category": "Public Opinion & Polling",
+    "scenario": "Belief one understands politics enough to participate",
+    "answer": "Internal efficacy",
+    "meaning": "Confidence in one's own political competence.",
+    "trap": "Not external efficacy.",
+    "related": "Public Opinion",
+    "priority": "Advanced"
+  },
+  {
+    "id": 170,
+    "category": "Public Opinion & Polling",
+    "scenario": "Person votes based on party label",
+    "answer": "Party identification",
+    "meaning": "Psychological attachment to a political party.",
+    "trap": "Not ideology, though related.",
+    "related": "Public Opinion",
+    "priority": "Core"
+  },
+  {
+    "id": 171,
+    "category": "Public Opinion & Polling",
+    "scenario": "Voter chooses candidate based on a single issue",
+    "answer": "Single-issue voting",
+    "meaning": "Voting based primarily on one policy concern.",
+    "trap": "Not party-line voting.",
+    "related": "Elections",
+    "priority": "Core"
+  },
+  {
+    "id": 172,
+    "category": "Public Opinion & Polling",
+    "scenario": "Vote choice based on past performance",
+    "answer": "Retrospective voting",
+    "meaning": "Voters judge incumbents by past performance.",
+    "trap": "Not prospective voting.",
+    "related": "Elections",
+    "priority": "High"
+  },
+  {
+    "id": 173,
+    "category": "Public Opinion & Polling",
+    "scenario": "Vote choice based on promises/plans for future",
+    "answer": "Prospective voting",
+    "meaning": "Voters choose based on expected future policies.",
+    "trap": "Not retrospective voting.",
+    "related": "Elections",
+    "priority": "High"
+  }
+]

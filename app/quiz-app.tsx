@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   cards as allCards,
   categories,
@@ -15,10 +15,22 @@ import {
   type Mode,
   type Question,
 } from "./lib/quiz-engine";
+import {
+  MAX_MASTERY,
+  buildSmartDeck,
+  categoryProgress,
+  loadPersisted,
+  rankByWeakness,
+  recordAnswer,
+  resetPersisted,
+  savePersisted,
+  type Persisted,
+} from "./lib/stats";
 
 type Stage = "setup" | "play" | "results";
+type DeckMode = "smart" | "weak-only" | "random";
 
-type Stat = {
+type RoundStat = {
   card: Card;
   attempts: number;
   gotRightFirstTry: boolean;
@@ -29,14 +41,34 @@ const DEFAULT_PRIORITIES = ["Core", "High"];
 export default function QuizApp() {
   const [stage, setStage] = useState<Stage>("setup");
   const [mode, setMode] = useState<Mode>("scenario");
+  const [deckMode, setDeckMode] = useState<DeckMode>("smart");
   const [selCats, setSelCats] = useState<string[]>([]);
   const [selPris, setSelPris] = useState<string[]>(DEFAULT_PRIORITIES);
   const [deckSize, setDeckSize] = useState<number>(20);
 
+  // Persisted stats (localStorage)
+  const [persisted, setPersisted] = useState<Persisted>(() => ({
+    version: 1,
+    cards: {},
+    bestStreak: 0,
+    currentStreak: 0,
+    totalAnswered: 0,
+  }));
+  const [hydrated, setHydrated] = useState(false);
+
+  useEffect(() => {
+    setPersisted(loadPersisted());
+    setHydrated(true);
+  }, []);
+
+  useEffect(() => {
+    if (hydrated) savePersisted(persisted);
+  }, [persisted, hydrated]);
+
   // Play state
   const [pool, setPool] = useState<Card[]>([]);
   const [queue, setQueue] = useState<Card[]>([]);
-  const [stats, setStats] = useState<Map<number, Stat>>(new Map());
+  const [stats, setStats] = useState<Map<number, RoundStat>>(new Map());
   const [current, setCurrent] = useState<Question | null>(null);
   const [picked, setPicked] = useState<string | null>(null);
   const [revealed, setRevealed] = useState(false);
@@ -49,9 +81,17 @@ export default function QuizApp() {
   function startQuiz() {
     const filtered = filterCards(selCats, selPris);
     if (filtered.length === 0) return;
-    const shuffled = shuffle(filtered);
-    const deck = shuffled.slice(0, Math.min(deckSize, shuffled.length));
-    const initStats = new Map<number, Stat>();
+    const targetSize = Math.min(deckSize, filtered.length);
+    let deck: Card[];
+    if (deckMode === "random") {
+      deck = shuffle(filtered).slice(0, targetSize);
+    } else if (deckMode === "weak-only") {
+      deck = buildSmartDeck(filtered, persisted, targetSize, "weak-only");
+    } else {
+      deck = buildSmartDeck(filtered, persisted, targetSize, "balanced");
+    }
+    if (deck.length === 0) return;
+    const initStats = new Map<number, RoundStat>();
     for (const c of deck) {
       initStats.set(c.id, { card: c, attempts: 0, gotRightFirstTry: true });
     }
@@ -70,6 +110,8 @@ export default function QuizApp() {
     setRevealed(true);
     const correct = current.correctSet.has(option);
     const cardId = current.card.id;
+    const prevStat = stats.get(cardId);
+    const isFirstAttempt = prevStat ? prevStat.attempts === 0 : false;
     setStats((prev) => {
       const next = new Map(prev);
       const s = next.get(cardId);
@@ -83,6 +125,10 @@ export default function QuizApp() {
       }
       return next;
     });
+    // Persist mastery only based on the first attempt at this card in the round.
+    if (isFirstAttempt) {
+      setPersisted((p) => recordAnswer(p, cardId, correct));
+    }
   }
 
   function next() {
@@ -118,7 +164,7 @@ export default function QuizApp() {
       .filter((s) => !s.gotRightFirstTry)
       .map((s) => s.card);
     if (missed.length === 0) return;
-    const initStats = new Map<number, Stat>();
+    const initStats = new Map<number, RoundStat>();
     for (const c of missed) {
       initStats.set(c.id, { card: c, attempts: 0, gotRightFirstTry: true });
     }
@@ -135,6 +181,8 @@ export default function QuizApp() {
       <Setup
         mode={mode}
         setMode={setMode}
+        deckMode={deckMode}
+        setDeckMode={setDeckMode}
         selCats={selCats}
         setSelCats={setSelCats}
         selPris={selPris}
@@ -143,6 +191,8 @@ export default function QuizApp() {
         setDeckSize={setDeckSize}
         filteredCount={filteredCount}
         onStart={startQuiz}
+        persisted={persisted}
+        onResetStats={() => setPersisted(resetPersisted())}
       />
     );
   }
@@ -182,6 +232,8 @@ export default function QuizApp() {
 function Setup(props: {
   mode: Mode;
   setMode: (m: Mode) => void;
+  deckMode: DeckMode;
+  setDeckMode: (m: DeckMode) => void;
   selCats: string[];
   setSelCats: (s: string[]) => void;
   selPris: string[];
@@ -190,10 +242,14 @@ function Setup(props: {
   setDeckSize: (n: number) => void;
   filteredCount: number;
   onStart: () => void;
+  persisted: Persisted;
+  onResetStats: () => void;
 }) {
   const {
     mode,
     setMode,
+    deckMode,
+    setDeckMode,
     selCats,
     setSelCats,
     selPris,
@@ -202,22 +258,54 @@ function Setup(props: {
     setDeckSize,
     filteredCount,
     onStart,
+    persisted,
+    onResetStats,
   } = props;
+  const [showStats, setShowStats] = useState(false);
 
   function toggle(list: string[], v: string, set: (n: string[]) => void) {
     set(list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
   }
 
+  const filteredCardsList = useMemo(
+    () => filterCards(selCats, selPris),
+    [selCats, selPris]
+  );
+  const ranked = useMemo(
+    () => rankByWeakness(filteredCardsList, persisted),
+    [filteredCardsList, persisted]
+  );
+  const weakCount = ranked.filter((r) => r.stats.asked > 0 && r.stats.mastery < MAX_MASTERY).length;
+  const progress = useMemo(
+    () => categoryProgress(allCards, persisted),
+    [persisted]
+  );
+  const totalAnswered = persisted.totalAnswered;
+  const bestStreak = persisted.bestStreak;
+  const currentStreak = persisted.currentStreak;
+
   return (
     <div className="mx-auto max-w-3xl px-6 py-10">
-      <h1 className="text-3xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50">
-        AP Gov Trigger Quiz
-      </h1>
-      <p className="mt-2 text-zinc-600 dark:text-zinc-400">
-        Two levels: define the term, or pick the term that fits the scenario.
-        Missed cards come back later in the round, and you can review them at
-        the end.
-      </p>
+      <div className="flex items-start justify-between gap-4">
+        <div>
+          <h1 className="text-3xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50">
+            AP Gov Trigger Quiz
+          </h1>
+          <p className="mt-2 text-zinc-600 dark:text-zinc-400">
+            Two levels: define the term, or pick the term that fits the
+            scenario. Missed cards come back later in the round and stay on
+            your weak-spots list until you nail them.
+          </p>
+        </div>
+      </div>
+
+      {totalAnswered > 0 ? (
+        <section className="mt-6 grid grid-cols-3 gap-3 rounded-lg border border-zinc-200 bg-white p-4 text-center dark:border-zinc-800 dark:bg-zinc-900">
+          <Stat label="Streak" value={currentStreak} />
+          <Stat label="Best" value={bestStreak} />
+          <Stat label="Answered" value={totalAnswered} />
+        </section>
+      ) : null}
 
       <section className="mt-8">
         <h2 className="text-sm font-semibold uppercase tracking-wide text-zinc-500">
@@ -235,6 +323,36 @@ function Setup(props: {
             onClick={() => setMode("scenario")}
             title="Trigger scenario"
             description="Shown a scenario — pick the AP Gov concept it’s testing."
+          />
+        </div>
+      </section>
+
+      <section className="mt-8">
+        <h2 className="text-sm font-semibold uppercase tracking-wide text-zinc-500">
+          Card selection
+        </h2>
+        <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <ModeCard
+            active={deckMode === "smart"}
+            onClick={() => setDeckMode("smart")}
+            title="Smart mix"
+            description="Mostly weak cards, some review. Recommended."
+          />
+          <ModeCard
+            active={deckMode === "weak-only"}
+            onClick={() => setDeckMode("weak-only")}
+            title="Weak spots"
+            description={
+              weakCount > 0
+                ? `Drill the ${weakCount} you've missed or haven't mastered.`
+                : "Drills your worst-performing cards first."
+            }
+          />
+          <ModeCard
+            active={deckMode === "random"}
+            onClick={() => setDeckMode("random")}
+            title="Random"
+            description="Pure shuffle, ignores your stats."
           />
         </div>
       </section>
@@ -310,6 +428,112 @@ function Setup(props: {
         >
           Start
         </button>
+      </div>
+
+      {totalAnswered > 0 ? (
+        <section className="mt-10">
+          <div className="flex items-center justify-between">
+            <h2 className="text-sm font-semibold uppercase tracking-wide text-zinc-500">
+              Mastery by category
+            </h2>
+            <button
+              onClick={() => setShowStats((v) => !v)}
+              className="text-xs text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-100"
+            >
+              {showStats ? "Hide weakest cards" : "Show weakest cards"}
+            </button>
+          </div>
+          <div className="mt-3 space-y-2">
+            {progress.map((p) => (
+              <MasteryRow key={p.category} progress={p} />
+            ))}
+          </div>
+          {showStats ? (
+            <div className="mt-4 rounded-lg border border-zinc-200 bg-white p-4 dark:border-zinc-800 dark:bg-zinc-900">
+              <div className="text-xs uppercase tracking-wide text-zinc-500">
+                Weakest 10 (lowest mastery, most missed)
+              </div>
+              <ul className="mt-2 space-y-2">
+                {ranked
+                  .filter((r) => r.stats.asked > 0)
+                  .slice(0, 10)
+                  .map((r) => (
+                    <li
+                      key={r.card.id}
+                      className="text-sm text-zinc-700 dark:text-zinc-300"
+                    >
+                      <span className="font-semibold">{r.card.answer}</span>
+                      <span className="ml-2 text-zinc-500">
+                        {r.stats.correct}/{r.stats.asked} · mastery {r.stats.mastery}/{MAX_MASTERY}
+                      </span>
+                    </li>
+                  ))}
+                {ranked.filter((r) => r.stats.asked > 0).length === 0 ? (
+                  <li className="text-sm text-zinc-500">
+                    No cards answered yet.
+                  </li>
+                ) : null}
+              </ul>
+            </div>
+          ) : null}
+          <div className="mt-4 text-right">
+            <button
+              onClick={() => {
+                if (
+                  typeof window !== "undefined" &&
+                  window.confirm(
+                    "Reset all progress and start over? This can't be undone."
+                  )
+                ) {
+                  onResetStats();
+                }
+              }}
+              className="text-xs text-zinc-400 hover:text-rose-500"
+            >
+              Reset progress
+            </button>
+          </div>
+        </section>
+      ) : null}
+    </div>
+  );
+}
+
+function Stat(props: { label: string; value: number }) {
+  return (
+    <div>
+      <div className="text-2xl font-semibold text-zinc-900 dark:text-zinc-50">
+        {props.value}
+      </div>
+      <div className="text-xs uppercase tracking-wide text-zinc-500">
+        {props.label}
+      </div>
+    </div>
+  );
+}
+
+function MasteryRow(props: {
+  progress: ReturnType<typeof categoryProgress>[number];
+}) {
+  const { progress } = props;
+  const pct =
+    progress.total > 0
+      ? Math.round((progress.avgMastery / MAX_MASTERY) * 100)
+      : 0;
+  return (
+    <div>
+      <div className="flex items-center justify-between text-xs text-zinc-600 dark:text-zinc-400">
+        <span>{progress.category}</span>
+        <span>
+          {progress.mastered}/{progress.total} mastered · {progress.seen}/
+          {progress.total} seen
+        </span>
+      </div>
+      <div className="mt-1 h-2 overflow-hidden rounded-full bg-zinc-200 dark:bg-zinc-800">
+        <div
+          className="h-full bg-emerald-500 transition-all"
+          style={{ width: `${pct}%` }}
+        />
       </div>
     </div>
   );
@@ -491,7 +715,7 @@ function Play(props: {
 }
 
 function Results(props: {
-  stats: Stat[];
+  stats: RoundStat[];
   mode: Mode;
   onReviewMissed: () => void;
   onReset: () => void;

@@ -47,7 +47,7 @@
     "meaning": "Evidence derived from illegally obtained evidence may also be excluded.",
     "trap": "Not independent source if police found it lawfully another way.",
     "related": "4th Amendment",
-    "priority": "High"
+    "priority": "Advanced"
   },
   {
     "id": 5,
@@ -183,7 +183,7 @@
     "id": 18,
     "category": "Civil Liberties & Civil Rights",
     "scenario": "Amish parents object to compulsory schooling after eighth grade",
-    "answer": "Free exercise / Yoder",
+    "answer": "Free exercise clause",
     "meaning": "Court protected Amish parents' religious objection to compulsory high school attendance.",
     "trap": "Not Engel, which is school prayer by government.",
     "related": "Wisconsin v. Yoder",
@@ -193,7 +193,7 @@
     "id": 19,
     "category": "Civil Liberties & Civil Rights",
     "scenario": "School leads students in official prayer",
-    "answer": "Establishment / Engel",
+    "answer": "Establishment clause",
     "meaning": "School-sponsored prayer violates the establishment clause.",
     "trap": "Not Yoder, which is parental religious exemption.",
     "related": "Engel v. Vitale",
@@ -266,7 +266,7 @@
     "answer": "Political spending as speech",
     "meaning": "Independent political spending is treated as protected speech.",
     "trap": "Not direct contribution limits, which can be regulated more than independent expenditures.",
-    "related": "Citizens United",
+    "related": "Buckley v. Valeo (foundational) / Citizens United v. FEC",
     "priority": "High"
   },
   {
@@ -424,7 +424,7 @@
     "category": "Civil Liberties & Civil Rights",
     "scenario": "Poll tax in federal elections",
     "answer": "Twenty-Fourth Amendment",
-    "meaning": "Bans poll taxes in federal elections.",
+    "meaning": "Bans poll taxes in federal elections. Harper v. Virginia Board of Elections (1966) later extended the ban to state elections under the Equal Protection Clause.",
     "trap": "Not 26th, which concerns voting age.",
     "related": "24th Amendment",
     "priority": "Core"
@@ -474,7 +474,7 @@
     "category": "Required Supreme Court Cases",
     "scenario": "Congress regulates guns near schools under Commerce Clause",
     "answer": "Limits on commerce power",
-    "meaning": "Congress cannot regulate non-economic activity too far removed from interstate commerce.",
+    "meaning": "Congress cannot use the Commerce Clause to regulate non-economic activity (like gun possession near schools) that does not substantially affect interstate commerce.",
     "trap": "Not McCulloch expansion; this is a limit on federal power.",
     "related": "United States v. Lopez",
     "priority": "High"
@@ -484,8 +484,8 @@
     "category": "Required Supreme Court Cases",
     "scenario": "One person, one vote redistricting challenge",
     "answer": "Justiciable redistricting",
-    "meaning": "Federal courts can hear redistricting cases under Equal Protection.",
-    "trap": "Not political question if the case asks equal protection apportionment.",
+    "meaning": "Federal courts can hear redistricting/apportionment cases under Equal Protection. Note: 'one person, one vote' for legislative districts came in Reynolds v. Sims (1964); Baker only opened the courthouse door.",
+    "trap": "Don't conflate Baker (justiciability) with Reynolds v. Sims (the actual one-person-one-vote rule for state legislatures).",
     "related": "Baker v. Carr",
     "priority": "High"
   },
@@ -691,13 +691,13 @@
   },
   {
     "id": 69,
-    "category": "Required Supreme Court Cases",
-    "scenario": "Abortion question in historical required-case framing",
+    "category": "Civil Liberties & Civil Rights",
+    "scenario": "Right-to-privacy / abortion precedent in historical AP context",
     "answer": "Privacy/liberty interest",
-    "meaning": "Historically taught as privacy/right-to-choose precedent, but current law changed after Dobbs.",
-    "trap": "Do not rely on Roe for current law questions unless the AP material asks historical required case context.",
-    "related": "Roe v. Wade / Dobbs context",
-    "priority": "Caution"
+    "meaning": "Historically taught privacy precedent; current law changed after Dobbs (2022). Note: Roe v. Wade is NOT one of the 15 AP-required Supreme Court cases.",
+    "trap": "Don't treat this as a required AP case; the CED list does not include Roe. Use only for historical context.",
+    "related": "Roe v. Wade (1973) / Dobbs v. Jackson (2022)",
+    "priority": "Advanced"
   },
   {
     "id": 70,
@@ -884,7 +884,7 @@
     "category": "Foundational Documents & Amendments",
     "scenario": "Civil jury trial",
     "answer": "Seventh Amendment",
-    "meaning": "Jury trial in civil cases.",
+    "meaning": "Right to civil jury trial in federal cases at common law over $20. Notably, the 7th Amendment is NOT incorporated against the states.",
     "trap": "Not Sixth criminal jury trial.",
     "related": "7th Amendment",
     "priority": "Low"
@@ -954,7 +954,7 @@
     "category": "Congress, Presidency, Courts & Bureaucracy",
     "scenario": "Senate approves treaties by two-thirds vote",
     "answer": "Treaty ratification",
-    "meaning": "President negotiates treaties, Senate ratifies by two-thirds.",
+    "meaning": "President negotiates treaties; Senate ratifies by two-thirds of senators present (Article II, §2).",
     "trap": "Not executive agreement, which bypasses formal Senate treaty approval.",
     "related": "President/Senate",
     "priority": "High"
@@ -994,7 +994,7 @@
     "category": "Congress, Presidency, Courts & Bureaucracy",
     "scenario": "Congress passes bill over president's veto",
     "answer": "Veto override",
-    "meaning": "Requires two-thirds vote in House and Senate.",
+    "meaning": "Requires two-thirds of members present and voting in both House and Senate (Article I, §7).",
     "trap": "Not simple majority.",
     "related": "Checks and balances",
     "priority": "Core"
@@ -1273,9 +1273,9 @@
     "id": 127,
     "category": "Federalism",
     "scenario": "Federal minimum standard but states can go beyond",
-    "answer": "Preemption / cooperative federalism",
-    "meaning": "Federal law may set baseline; state laws cannot conflict but can sometimes be stricter.",
-    "trap": "Not reserved power if federal law occupies field.",
+    "answer": "Cooperative federalism (federal floor)",
+    "meaning": "Federal law sets a minimum standard; states may legislate stricter rules. Distinct from preemption, which displaces state law entirely.",
+    "trap": "Not preemption — preemption blocks state law. Here the federal rule is a floor, not a ceiling.",
     "related": "Federalism",
     "priority": "Core"
   },
